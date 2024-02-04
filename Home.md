@@ -1,4 +1,4 @@
-Welcome to the Powershell wiki!
+[https://github.com/CodeAWS1/Powershell.wiki.git](git remote add origin git@github.com:CodeAWS1/Powershell.git git branch -M main git push -u origin main)Welcome to the Powershell wiki!
 <?XML Version="1.0" 
 Encoding="UTF-8"?>
 OAUTH CID:619
